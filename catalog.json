@@ -5,7 +5,7 @@
   "name": "Christmas Elf Kit",
   "pitch": "Arrival letter, 24 daily notes, goodbye letter. Editable, print tonight.",
   "section": "christmas",
-  "url": "https://www.etsy.com/listing/4601338348",
+  "url": "https://northernnamegifts.etsy.com/ca/listing/4601338348/elf-arrival-letter-printable-editable",
   "img": "img/etsy-4601338348.jpg"
  },
  {
@@ -32,7 +32,7 @@
   "name": "22 Christmas Games Bundle",
   "pitch": "Bingo for 30, charades, riddles, story dice and more.",
   "section": "christmas",
-  "url": "https://www.etsy.com/listing/4601831383",
+  "url": "https://northernnamegifts.etsy.com/ca/listing/4601831383/christmas-games-bundle-22-printable",
   "img": "img/etsy-4601831383.jpg"
  },
  {
@@ -232,6 +232,24 @@
   "section": "kids",
   "url": "https://www.amazon.com/dp/B0H61K1QVH",
   "img": "img/book-B0H61K1QVH.jpg"
+ },
+ {
+  "kind": "amazon",
+  "id": "B0HT6QKXC7",
+  "name": "Everyday Life Skills Workbook for Kids",
+  "pitch": "Hands-on practice for everyday life, designed for ages 6–9.",
+  "section": "kids",
+  "url": "https://www.amazon.com/dp/B0HT6QKXC7",
+  "img": "img/life-skills-B0HT6QKXC7.svg"
+ },
+ {
+  "kind": "amazon",
+  "id": "B0HT71WRDK",
+  "name": "Life Skills Workbook for Tweens",
+  "pitch": "Practice everyday skills and build independence. Ages 10–13.",
+  "section": "kids",
+  "url": "https://www.amazon.com/dp/B0HT71WRDK",
+  "img": "img/life-skills-B0HT71WRDK.svg"
  },
  {
   "kind": "amazon",
